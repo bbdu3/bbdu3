@@ -3,7 +3,7 @@
 > **统计周期**：2026年10月3日 — 2026年10月9日
 > **用户**：[bbdu3](https://github.com/bbdu3)（bbdu3）
 > **简介**：
-> **公开仓库数**：14 | **Followers**：0 | **Following**：3
+> **公开仓库数**：16 | **Followers**：0 | **Following**：3
 
 ---
 
@@ -18,7 +18,6 @@
 | Pull Request 数 | **2** 个（已合并 2，开放 0） |
 | Issue 数 | **0** 个 |
 | Commit 数 | **1** 次 |
-| 活动事件数 | **14** 次 |
 | 总活动量 | **3** |
 
 ### 🎯 工作重心分布
@@ -58,11 +57,6 @@ iflytek                        ████████████████�
 | 📝 **Pull Request** | 2 | 已合并 2，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
 | 💻 **Commit** | 1 | 代码提交 |
-| 📝 **PushEvent** | 7 | 代码推送 |
-| 🔀 **PullRequestEvent** | 3 | PR 操作 |
-| 🌿 **CreateEvent** | 2 | 创建分支/标签 |
-| 🗑️ **DeleteEvent** | 1 | 删除分支 |
-| 💬 **IssueCommentEvent** | 1 | Issue 评论 |
 
 ---
 
@@ -153,4 +147,4 @@ iflytek                        ████████████████�
 
 ---
 
-*报告生成时间：2026-11-07（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-14（北京时间） | 数据来源：GitHub Search API, Events API*

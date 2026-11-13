@@ -3,7 +3,7 @@
 > **统计周期**：2026年10月10日 — 2026年10月16日
 > **用户**：[bbdu3](https://github.com/bbdu3)（bbdu3）
 > **简介**：
-> **公开仓库数**：14 | **Followers**：0 | **Following**：3
+> **公开仓库数**：16 | **Followers**：0 | **Following**：3
 
 ---
 
@@ -18,7 +18,7 @@
 | Pull Request 数 | **3** 个（已合并 3，开放 0） |
 | Issue 数 | **1** 个 |
 | Commit 数 | **7** 次 |
-| 活动事件数 | **27** 次 |
+| 活动事件数 | **2** 次 |
 | 总活动量 | **11** |
 
 ### 🎯 工作重心分布
@@ -60,12 +60,7 @@ airockchip                     █                    9%
 | 📝 **Pull Request** | 3 | 已合并 3，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
 | 💻 **Commit** | 7 | 代码提交 |
-| 🔀 **PullRequestEvent** | 9 | PR 操作 |
-| 💬 **IssueCommentEvent** | 5 | Issue 评论 |
-| 📝 **PushEvent** | 5 | 代码推送 |
-| 🗑️ **DeleteEvent** | 4 | 删除分支 |
-| 🌿 **CreateEvent** | 3 | 创建分支/标签 |
-| 📋 **IssuesEvent** | 1 | Issue 操作 |
+| 🌿 **CreateEvent** | 2 | 创建分支/标签 |
 
 ---
 
@@ -73,7 +68,7 @@ airockchip                     █                    9%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2026-10-10（六） | 4 | ████░ | 4 项活动（iflytek/iFly-Skills), iflytek/astron-rpa） |
+| 2026-10-10（六） | 4 | ████░ | 4 项活动（iflytek/astron-rpa, iflytek/iFly-Skills)） |
 | 2026-10-11（日） | 0 | ░░░░░ | — |
 | 2026-10-12（一） | 1 | █░░░░ | iflytek/astron-rpa: supplement CI process
 
@@ -182,4 +177,4 @@ Signed- |
 
 ---
 
-*报告生成时间：2026-11-07（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-14（北京时间） | 数据来源：GitHub Search API, Events API*

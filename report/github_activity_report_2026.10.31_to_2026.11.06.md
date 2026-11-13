@@ -3,7 +3,7 @@
 > **统计周期**：2026年10月31日 — 2026年11月6日
 > **用户**：[bbdu3](https://github.com/bbdu3)（bbdu3）
 > **简介**：
-> **公开仓库数**：14 | **Followers**：0 | **Following**：3
+> **公开仓库数**：16 | **Followers**：0 | **Following**：3
 
 ---
 
@@ -15,10 +15,10 @@
 |------|------|
 | 涉及组织数 | **4** 个 |
 | 涉及仓库数 | **5** 个 |
-| Pull Request 数 | **4** 个（已合并 0，开放 4） |
+| Pull Request 数 | **4** 个（已合并 2，开放 2） |
 | Issue 数 | **2** 个 |
 | Commit 数 | **2** 次 |
-| 活动事件数 | **20** 次 |
+| 活动事件数 | **21** 次 |
 | 总活动量 | **8** |
 
 ### 🎯 工作重心分布
@@ -33,10 +33,11 @@ bbdu3                          ██                   12%
 ### 💡 核心总结
 
 1. **modelcontextprotocol** 是最大贡献方向（62%），涉及 2 个仓库，共 5 次活动。
-2. **4** 个 PR 仍在开放/Review 中。
-3. 活跃高峰出现在 **2026-11-06**（5 次活动），展现了高强度的工作节奏。
-4. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 2 个仓库提交了 **2** 次代码。
+2. 共 **2** 个 PR 已合并，覆盖 1 个仓库。
+3. **2** 个 PR 仍在开放/Review 中。
+4. 活跃高峰出现在 **2026-11-06**（5 次活动），展现了高强度的工作节奏。
+5. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
+6. 在 2 个仓库提交了 **2** 次代码。
 
 ### 📊 与上一周对比
 
@@ -60,7 +61,7 @@ bbdu3                          ██                   12%
 | 指标 | 数量 | 说明 |
 |------|------|------|
 | 📊 **总活动** | **8** | PR + Issue + Commit |
-| 📝 **Pull Request** | 4 | 已合并 0，开放 4 |
+| 📝 **Pull Request** | 4 | 已合并 2，开放 2 |
 | 📋 **Issue** | 2 | 创建 Issue |
 | 💻 **Commit** | 2 | 代码提交 |
 | 💬 **IssueCommentEvent** | 6 | Issue 评论 |
@@ -68,6 +69,7 @@ bbdu3                          ██                   12%
 | 📋 **IssuesEvent** | 3 | Issue 操作 |
 | 🍴 **ForkEvent** | 3 | Fork |
 | 🌿 **CreateEvent** | 2 | 创建分支/标签 |
+| 🗑️ **DeleteEvent** | 1 | 删除分支 |
 | 📝 **PushEvent** | 1 | 代码推送 |
 
 ---
@@ -82,7 +84,7 @@ bbdu3                          ██                   12%
 | 2026-11-03（二） | 0 | ░░░░░ | — |
 | 2026-11-04（三） | 2 | ██░░░ | PR #4150 (ggml-org/whisper.cpp); PR #660 (modelcontextprotocol/php-sdk) |
 | 2026-11-05（四） | 1 | █░░░░ | PR #670 (modelcontextprotocol/php-sdk) |
-| **2026-11-06（五）** | **5** | █████ | 5 项活动（modelcontextprotocol/swift-sdk), bbdu3/bbdu3, iflytek/astron-rpa） |
+| **2026-11-06（五）** | **5** | █████ | 5 项活动（iflytek/astron-rpa, bbdu3/bbdu3, modelcontextprotocol/swift-sdk)） |
 
 > **活跃高峰**：2026-11-06（5 次活动）为最高峰。
 
@@ -115,16 +117,17 @@ bbdu3                          ██                   12%
 
 ### 5.1 已合并/已关闭的 PR ✅
 
-> 本周期无已合并的 PR。
+| # | 仓库 | PR | 标题 | 状态 |
+|---|------|----|------|------|
+| 1 | modelcontextprotocol/php-sdk | [#670](https://github.com/modelcontextprotocol/php-sdk/pull/670) | [Server] Allow context propagation into handler fibers | ✅ 已合并 |
+| 2 | modelcontextprotocol/php-sdk | [#660](https://github.com/modelcontextprotocol/php-sdk/pull/660) | [Client] Support completing OAuth authorization in a later request | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
 | 1 | modelcontextprotocol/swift-sdk | [#323](https://github.com/modelcontextprotocol/swift-sdk/pull/323) | Fix: JSON-RPC message loss when TCP reads contain heartbeats | 🔄 开放 |
-| 2 | modelcontextprotocol/php-sdk | [#670](https://github.com/modelcontextprotocol/php-sdk/pull/670) | [Server] Allow context propagation into handler fibers | 🔄 开放 |
-| 3 | ggml-org/whisper.cpp | [#4150](https://github.com/ggml-org/whisper.cpp/pull/4150) | whisper: validate model headers and vocabulary bounds before loading | 🔄 开放 |
-| 4 | modelcontextprotocol/php-sdk | [#660](https://github.com/modelcontextprotocol/php-sdk/pull/660) | [Client] Support completing OAuth authorization in a later request | 🔄 开放 |
+| 2 | ggml-org/whisper.cpp | [#4150](https://github.com/ggml-org/whisper.cpp/pull/4150) | whisper: validate model headers and vocabulary bounds before loading | 🔄 开放 |
 
 ---
 
@@ -197,4 +200,4 @@ bbdu3                          ██                   12%
 
 ---
 
-*报告生成时间：2026-11-07（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-14（北京时间） | 数据来源：GitHub Search API, Events API*
