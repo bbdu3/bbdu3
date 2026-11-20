@@ -73,7 +73,7 @@ hnxtcloud                      ███                  17%
 | 2026-08-23（日） | 0 | ░░░░░ | — |
 | 2026-08-24（一） | 2 | ██░░░ | PR #752 (iflytek/skillhub); Issue #749 |
 | 2026-08-25（二） | 0 | ░░░░░ | — |
-| 2026-08-26（三） | 4 | ████░ | 4 项活动（iflytek/skillhub, hnxtcloud/astronhub, tellbom/skillhub） |
+| 2026-08-26（三） | 4 | ████░ | 4 项活动（hnxtcloud/astronhub, brandonfang06/skillhub-security, tellbom/skillhub） |
 | 2026-08-27（四） | 0 | ░░░░░ | — |
 | 2026-08-28（五） | 0 | ░░░░░ | — |
 
@@ -181,4 +181,4 @@ hnxtcloud                      ███                  17%
 
 ---
 
-*报告生成时间：2026-11-14（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*

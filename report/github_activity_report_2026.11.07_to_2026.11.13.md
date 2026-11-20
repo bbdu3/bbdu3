@@ -18,7 +18,7 @@
 | Pull Request 数 | **5** 个（已合并 2，开放 3） |
 | Issue 数 | **1** 个 |
 | Commit 数 | **2** 次 |
-| 活动事件数 | **29** 次 |
+| 活动事件数 | **31** 次 |
 | 总活动量 | **8** |
 
 ### 🎯 工作重心分布
@@ -64,8 +64,8 @@ ggml-org                       ██                   12%
 | 💻 **Commit** | 2 | 代码提交 |
 | 💬 **IssueCommentEvent** | 9 | Issue 评论 |
 | 🔀 **PullRequestEvent** | 8 | PR 操作 |
+| 🌿 **CreateEvent** | 5 | 创建分支/标签 |
 | 📝 **PushEvent** | 4 | 代码推送 |
-| 🌿 **CreateEvent** | 3 | 创建分支/标签 |
 | 🍴 **ForkEvent** | 2 | Fork |
 | 🗑️ **DeleteEvent** | 2 | 删除分支 |
 | 📋 **IssuesEvent** | 1 | Issue 操作 |
@@ -195,4 +195,4 @@ ggml-org                       ██                   12%
 
 ---
 
-*报告生成时间：2026-11-14（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*

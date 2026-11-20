@@ -18,7 +18,7 @@
 | Pull Request 数 | **3** 个（已合并 3，开放 0） |
 | Issue 数 | **1** 个 |
 | Commit 数 | **3** 次 |
-| 活动事件数 | **19** 次 |
+| 活动事件数 | **15** 次 |
 | 总活动量 | **7** |
 
 ### 🎯 工作重心分布
@@ -60,11 +60,10 @@ iflytek                        ████████████████�
 | 📋 **Issue** | 1 | 创建 Issue |
 | 💻 **Commit** | 3 | 代码提交 |
 | 🔀 **PullRequestEvent** | 6 | PR 操作 |
-| 📝 **PushEvent** | 4 | 代码推送 |
-| 💬 **IssueCommentEvent** | 3 | Issue 评论 |
 | 🌿 **CreateEvent** | 3 | 创建分支/标签 |
+| 📝 **PushEvent** | 2 | 代码推送 |
+| 💬 **IssueCommentEvent** | 2 | Issue 评论 |
 | 🗑️ **DeleteEvent** | 2 | 删除分支 |
-| 📋 **IssuesEvent** | 1 | Issue 操作 |
 
 ---
 
@@ -77,7 +76,7 @@ iflytek                        ████████████████�
 | 2026-10-19（一） | 0 | ░░░░░ | — |
 | 2026-10-20（二） | 2 | ██░░░ | Issue #120; iflytek/astron-rpa: fix(n8n): align rebased compon |
 | 2026-10-21（三） | 0 | ░░░░░ | — |
-| **2026-10-22（四）** | **5** | █████ | 5 项活动（iflytek/iFly-Skills, iflytek/astron-rpa), iflytek/iFly-Skills)） |
+| **2026-10-22（四）** | **5** | █████ | 5 项活动（iflytek/iFly-Skills), iflytek/iFly-Skills, iflytek/astron-rpa)） |
 | 2026-10-23（五） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2026-10-22（5 次活动）为最高峰。
@@ -171,4 +170,4 @@ iflytek                        ████████████████�
 
 ---
 
-*报告生成时间：2026-11-14（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
