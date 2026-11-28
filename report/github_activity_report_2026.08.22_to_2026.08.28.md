@@ -43,10 +43,10 @@ hnxtcloud                      ███                  17%
 
 | 指标 | 上周 | 本周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 9 | **6** | -33% | 📉 -3 |
+| **总活动量** | 10 | **6** | -40% | 📉 -4 |
 | Pull Request | 3 | 1 | -67% | 📉 -2 |
 | Issue | 2 | 1 | -50% | 📉 -1 |
-| Commit | 4 | 4 | 0% | ➡️ 持平 |
+| Commit | 5 | 4 | -20% | 📉 -1 |
 
 - 🆕 **新增活跃仓库**：`brandonfang06/skillhub-security`, `hnxtcloud/astronhub`, `tellbom/skillhub`
 - ❌ **不再活跃的仓库**：`bbdu3/bbdu3`, `iflytek/astron-harness-tutorial`, `iflytek/astron-rpa`
@@ -73,7 +73,7 @@ hnxtcloud                      ███                  17%
 | 2026-08-23（日） | 0 | ░░░░░ | — |
 | 2026-08-24（一） | 2 | ██░░░ | PR #752 (iflytek/skillhub); Issue #749 |
 | 2026-08-25（二） | 0 | ░░░░░ | — |
-| 2026-08-26（三） | 4 | ████░ | 4 项活动（hnxtcloud/astronhub, brandonfang06/skillhub-security, tellbom/skillhub） |
+| 2026-08-26（三） | 4 | ████░ | 4 项活动（iflytek/skillhub, hnxtcloud/astronhub, brandonfang06/skillhub-security） |
 | 2026-08-27（四） | 0 | ░░░░░ | — |
 | 2026-08-28（五） | 0 | ░░░░░ | — |
 
@@ -181,4 +181,4 @@ hnxtcloud                      ███                  17%
 
 ---
 
-*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*

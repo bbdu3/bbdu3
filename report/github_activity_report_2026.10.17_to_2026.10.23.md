@@ -18,7 +18,6 @@
 | Pull Request 数 | **3** 个（已合并 3，开放 0） |
 | Issue 数 | **1** 个 |
 | Commit 数 | **3** 次 |
-| 活动事件数 | **15** 次 |
 | 总活动量 | **7** |
 
 ### 🎯 工作重心分布
@@ -59,11 +58,6 @@ iflytek                        ████████████████�
 | 📝 **Pull Request** | 3 | 已合并 3，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
 | 💻 **Commit** | 3 | 代码提交 |
-| 🔀 **PullRequestEvent** | 6 | PR 操作 |
-| 🌿 **CreateEvent** | 3 | 创建分支/标签 |
-| 📝 **PushEvent** | 2 | 代码推送 |
-| 💬 **IssueCommentEvent** | 2 | Issue 评论 |
-| 🗑️ **DeleteEvent** | 2 | 删除分支 |
 
 ---
 
@@ -170,4 +164,4 @@ iflytek                        ████████████████�
 
 ---
 
-*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*

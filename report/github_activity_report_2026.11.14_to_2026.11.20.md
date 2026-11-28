@@ -39,12 +39,12 @@ modelcontextprotocol           ████████████████�
 
 | 指标 | 上周 | 本周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 8 | **1** | -88% | 📉 -7 |
+| **总活动量** | 10 | **1** | -90% | 📉 -9 |
 | Pull Request | 5 | 1 | -80% | 📉 -4 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 2 | 0 | -100% | 📉 -2 |
+| Commit | 4 | 0 | -100% | 📉 -4 |
 
-- ❌ **不再活跃的仓库**：`ggml-org/whisper.cpp`, `modelcontextprotocol/python-sdk`, `modelcontextprotocol/swift-sdk`, `modelcontextprotocol/typescript-sdk`
+- ❌ **不再活跃的仓库**：`ggml-org/whisper.cpp`, `modelcontextprotocol/php-sdk-client`, `modelcontextprotocol/php-sdk-server`, `modelcontextprotocol/python-sdk`, `modelcontextprotocol/swift-sdk`, `modelcontextprotocol/typescript-sdk`
 - ✅ **工作重心稳定**：继续聚焦 **modelcontextprotocol**
 
 ---
@@ -145,4 +145,4 @@ modelcontextprotocol           ████████████████�
 
 ---
 
-*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*

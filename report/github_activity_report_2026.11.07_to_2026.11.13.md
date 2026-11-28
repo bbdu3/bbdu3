@@ -14,28 +14,28 @@
 | 维度 | 数值 |
 |------|------|
 | 涉及组织数 | **2** 个 |
-| 涉及仓库数 | **5** 个 |
-| Pull Request 数 | **5** 个（已合并 2，开放 3） |
+| 涉及仓库数 | **7** 个 |
+| Pull Request 数 | **5** 个（已合并 3，开放 2） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **2** 次 |
+| Commit 数 | **4** 次 |
 | 活动事件数 | **31** 次 |
-| 总活动量 | **8** |
+| 总活动量 | **10** |
 
 ### 🎯 工作重心分布
 
 ```
-modelcontextprotocol           █████████████████    88%
-ggml-org                       ██                   12%
+modelcontextprotocol           ██████████████████   90%
+ggml-org                       ██                   10%
 ```
 
 ### 💡 核心总结
 
-1. **modelcontextprotocol** 是最大贡献方向（88%），涉及 4 个仓库，共 7 次活动。
-2. 共 **2** 个 PR 已合并，覆盖 2 个仓库。
-3. **3** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-11-13**（3 次活动），展现了高强度的工作节奏。
+1. **modelcontextprotocol** 是最大贡献方向（90%），涉及 6 个仓库，共 9 次活动。
+2. 共 **3** 个 PR 已合并，覆盖 3 个仓库。
+3. **2** 个 PR 仍在开放/Review 中。
+4. 活跃高峰出现在 **2026-11-10**（4 次活动），展现了高强度的工作节奏。
 5. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 1 个仓库提交了 **2** 次代码。
+6. 在 3 个仓库提交了 **4** 次代码。
 
 ### 📊 与上一周对比
 
@@ -43,12 +43,12 @@ ggml-org                       ██                   12%
 
 | 指标 | 上周 | 本周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 8 | **8** | 0% | ➡️ 持平 |
+| **总活动量** | 8 | **10** | +25% | 📈 +2 |
 | Pull Request | 4 | 5 | +25% | 📈 +1 |
 | Issue | 2 | 1 | -50% | 📉 -1 |
-| Commit | 2 | 2 | 0% | ➡️ 持平 |
+| Commit | 2 | 4 | +100% | 📈 +2 |
 
-- 🆕 **新增活跃仓库**：`modelcontextprotocol/python-sdk`, `modelcontextprotocol/typescript-sdk`
+- 🆕 **新增活跃仓库**：`modelcontextprotocol/php-sdk-client`, `modelcontextprotocol/php-sdk-server`, `modelcontextprotocol/python-sdk`, `modelcontextprotocol/typescript-sdk`
 - ❌ **不再活跃的仓库**：`bbdu3/bbdu3`, `iflytek/astron-rpa`
 - ✅ **工作重心稳定**：继续聚焦 **modelcontextprotocol**
 
@@ -58,10 +58,10 @@ ggml-org                       ██                   12%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **8** | PR + Issue + Commit |
-| 📝 **Pull Request** | 5 | 已合并 2，开放 3 |
+| 📊 **总活动** | **10** | PR + Issue + Commit |
+| 📝 **Pull Request** | 5 | 已合并 3，开放 2 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 2 | 代码提交 |
+| 💻 **Commit** | 4 | 代码提交 |
 | 💬 **IssueCommentEvent** | 9 | Issue 评论 |
 | 🔀 **PullRequestEvent** | 8 | PR 操作 |
 | 🌿 **CreateEvent** | 5 | 创建分支/标签 |
@@ -77,14 +77,14 @@ ggml-org                       ██                   12%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2026-11-07（六） | 0 | ░░░░░ | — |
-| 2026-11-08（日） | 1 | █░░░░ | modelcontextprotocol/php-sdk: [Server] Allow conte |
+| 2026-11-08（日） | 2 | ██░░░ | modelcontextprotocol/php-sdk: [Server] Allow conte; modelcontextprotocol/php-sdk-server: [Server] Allo |
 | 2026-11-09（一） | 1 | █░░░░ | PR #328 (modelcontextprotocol/swift-sdk) |
-| 2026-11-10（二） | 3 | ███░░ | PR #4164 (ggml-org/whisper.cpp); PR #3169 (modelcontextprotocol/typescript-sdk); modelcontextprotocol/php-sdk: [Client] Support com |
+| 2026-11-10（二） | 4 | ████░ | 4 项活动（modelcontextprotocol/php-sdk, modelcontextprotocol/typescript-sdk), modelcontextprotocol/php-sdk-client） |
 | 2026-11-11（三） | 0 | ░░░░░ | — |
 | 2026-11-12（四） | 0 | ░░░░░ | — |
 | 2026-11-13（五） | 3 | ███░░ | PR #3853 (modelcontextprotocol/python-sdk); PR #3181 (modelcontextprotocol/typescript-sdk); Issue #3854 |
 
-> **活跃高峰**：2026-11-13（3 次活动）为最高峰。
+> **活跃高峰**：2026-11-10（4 次活动）为最高峰。
 
 ---
 
@@ -94,8 +94,8 @@ ggml-org                       ██                   12%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **modelcontextprotocol** | 7 | 87.5% | modelcontextprotocol/python-sdk(2), modelcontextprotocol/typescript-sdk(2), modelcontextprotocol/php-sdk(2) | Issue, PR, Push |
-| ggml-org | 1 | 12.5% | ggml-org/whisper.cpp(1) | PR |
+| **modelcontextprotocol** | 9 | 90.0% | modelcontextprotocol/python-sdk(2), modelcontextprotocol/typescript-sdk(2), modelcontextprotocol/php-sdk(2) | Issue, PR, Push |
+| ggml-org | 1 | 10.0% | ggml-org/whisper.cpp(1) | PR |
 
 ### 4.2 仓库详细 Top 10
 
@@ -106,6 +106,8 @@ ggml-org                       ██                   12%
 | 3 | **modelcontextprotocol/php-sdk** | 2 | 0 | 0 | 2 | Commit: [Server] Allow context propagation into ha; Commit: [Client] Support completing OAuth authoriz |
 | 4 | **ggml-org/whisper.cpp** | 1 | 1 | 0 | 0 | PR #4164: models: support BF16 tensors in h5 conve |
 | 5 | **modelcontextprotocol/swift-sdk** | 1 | 1 | 0 | 0 | PR #328: Complete batch request tasks when withBat |
+| 6 | **modelcontextprotocol/php-sdk-client** | 1 | 0 | 0 | 1 | Commit: [Client] Support completing OAuth authoriz |
+| 7 | **modelcontextprotocol/php-sdk-server** | 1 | 0 | 0 | 1 | Commit: [Server] Allow context propagation into ha |
 
 ---
 
@@ -117,6 +119,7 @@ ggml-org                       ██                   12%
 |---|------|----|------|------|
 | 1 | modelcontextprotocol/python-sdk | [#3853](https://github.com/modelcontextprotocol/python-sdk/pull/3853) | Fix: Remove five unused variables | 🔒 已关闭 |
 | 2 | modelcontextprotocol/typescript-sdk | [#3169](https://github.com/modelcontextprotocol/typescript-sdk/pull/3169) | fix(client): validate protected resource metadata identity | 🔒 已关闭 |
+| 3 | modelcontextprotocol/swift-sdk | [#328](https://github.com/modelcontextprotocol/swift-sdk/pull/328) | Complete batch request tasks when withBatch fails | 🔒 已关闭 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
@@ -124,7 +127,6 @@ ggml-org                       ██                   12%
 |---|------|----|------|------|
 | 1 | modelcontextprotocol/typescript-sdk | [#3181](https://github.com/modelcontextprotocol/typescript-sdk/pull/3181) | fix(node): remove unused request listener and context | 🔄 开放 |
 | 2 | ggml-org/whisper.cpp | [#4164](https://github.com/ggml-org/whisper.cpp/pull/4164) | models: support BF16 tensors in h5 conversion | 🔄 开放 |
-| 3 | modelcontextprotocol/swift-sdk | [#328](https://github.com/modelcontextprotocol/swift-sdk/pull/328) | Complete batch request tasks when withBatch fails | 🔄 开放 |
 
 ---
 
@@ -180,6 +182,8 @@ ggml-org                       ██                   12%
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | modelcontextprotocol/php-sdk | 2 | 2026-11-08 | [Server] Allow context propagation into handler fi; [Client] Support completing OAuth authorization in |
+| modelcontextprotocol/php-sdk-client | 1 | 2026-11-10 | [Client] Support completing OAuth authorization in |
+| modelcontextprotocol/php-sdk-server | 1 | 2026-11-08 | [Server] Allow context propagation into handler fi |
 
 ---
 
@@ -195,4 +199,4 @@ ggml-org                       ██                   12%
 
 ---
 
-*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*

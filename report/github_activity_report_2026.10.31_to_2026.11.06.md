@@ -84,7 +84,7 @@ bbdu3                          ██                   12%
 | 2026-11-03（二） | 0 | ░░░░░ | — |
 | 2026-11-04（三） | 2 | ██░░░ | PR #4150 (ggml-org/whisper.cpp); PR #660 (modelcontextprotocol/php-sdk) |
 | 2026-11-05（四） | 1 | █░░░░ | PR #670 (modelcontextprotocol/php-sdk) |
-| **2026-11-06（五）** | **5** | █████ | 5 项活动（modelcontextprotocol/swift-sdk), iflytek/astron-rpa, bbdu3/bbdu3） |
+| **2026-11-06（五）** | **5** | █████ | 5 项活动（bbdu3/bbdu3, modelcontextprotocol/swift-sdk), iflytek/astron-rpa） |
 
 > **活跃高峰**：2026-11-06（5 次活动）为最高峰。
 
@@ -200,4 +200,4 @@ bbdu3                          ██                   12%
 
 ---
 
-*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*

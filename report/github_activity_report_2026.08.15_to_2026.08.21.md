@@ -15,26 +15,25 @@
 |------|------|
 | 涉及组织数 | **2** 个 |
 | 涉及仓库数 | **4** 个 |
-| Pull Request 数 | **3** 个（已合并 2，开放 1） |
+| Pull Request 数 | **3** 个（已合并 3，开放 0） |
 | Issue 数 | **2** 个 |
-| Commit 数 | **4** 次 |
-| 总活动量 | **9** |
+| Commit 数 | **5** 次 |
+| 总活动量 | **10** |
 
 ### 🎯 工作重心分布
 
 ```
-bbdu3                          ███████████          56%
-iflytek                        ████████             44%
+bbdu3                          ██████████           50%
+iflytek                        ██████████           50%
 ```
 
 ### 💡 核心总结
 
-1. **bbdu3** 是最大贡献方向（56%），涉及 1 个仓库，共 5 次活动。
-2. 共 **2** 个 PR 已合并，覆盖 2 个仓库。
-3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-08-17**（7 次活动），展现了高强度的工作节奏。
-5. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 1 个仓库提交了 **4** 次代码。
+1. **bbdu3** 是最大贡献方向（50%），涉及 1 个仓库，共 5 次活动。
+2. 共 **3** 个 PR 已合并，覆盖 3 个仓库。
+3. 活跃高峰出现在 **2026-08-17**（7 次活动），展现了高强度的工作节奏。
+4. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
+5. 在 2 个仓库提交了 **5** 次代码。
 
 ### 📊 与上一周对比
 
@@ -42,10 +41,10 @@ iflytek                        ████████             44%
 
 | 指标 | 上周 | 本周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 9 | **9** | 0% | ➡️ 持平 |
+| **总活动量** | 9 | **10** | +11% | 📈 +1 |
 | Pull Request | 3 | 3 | 0% | ➡️ 持平 |
 | Issue | 4 | 2 | -50% | 📉 -2 |
-| Commit | 2 | 4 | +100% | 📈 +2 |
+| Commit | 2 | 5 | +150% | 📈 +3 |
 
 - 🆕 **新增活跃仓库**：`bbdu3/bbdu3`, `iflytek/astron-harness-tutorial`, `iflytek/skillhub`
 - ❌ **不再活跃的仓库**：`iflytek/iFly-Skills`
@@ -57,10 +56,10 @@ iflytek                        ████████             44%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **9** | PR + Issue + Commit |
-| 📝 **Pull Request** | 3 | 已合并 2，开放 1 |
+| 📊 **总活动** | **10** | PR + Issue + Commit |
+| 📝 **Pull Request** | 3 | 已合并 3，开放 0 |
 | 📋 **Issue** | 2 | 创建 Issue |
-| 💻 **Commit** | 4 | 代码提交 |
+| 💻 **Commit** | 5 | 代码提交 |
 
 ---
 
@@ -70,10 +69,12 @@ iflytek                        ████████             44%
 |------|--------|--------|----------|
 | 2026-08-15（六） | 0 | ░░░░░ | — |
 | 2026-08-16（日） | 0 | ░░░░░ | — |
-| **2026-08-17（一）** | **7** | ███████ | 7 项活动（bbdu3/bbdu3), bbdu3/bbdu3, iflytek/astron-rpa)） |
+| **2026-08-17（一）** | **7** | ███████ | 7 项活动（bbdu3/bbdu3), iflytek/astron-rpa), bbdu3/bbdu3） |
 | 2026-08-18（二） | 0 | ░░░░░ | — |
 | 2026-08-19（三） | 0 | ░░░░░ | — |
-| 2026-08-20（四） | 1 | █░░░░ | PR #73 (iflytek/astron-harness-tutorial) |
+| 2026-08-20（四） | 2 | ██░░░ | PR #73 (iflytek/astron-harness-tutorial); iflytek/astron-harness-tutorial: repair-md
+
+Signed |
 | 2026-08-21（五） | 1 | █░░░░ | Issue #740 |
 
 > **活跃高峰**：2026-08-17（7 次活动）为最高峰。
@@ -86,16 +87,16 @@ iflytek                        ████████             44%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **bbdu3** | 5 | 55.6% | bbdu3/bbdu3(5) | PR, Push |
-| **iflytek** | 4 | 44.4% | iflytek/astron-rpa(2), iflytek/astron-harness-tutorial(1), iflytek/skillhub(1) | Issue, PR |
+| **bbdu3** | 5 | 50.0% | bbdu3/bbdu3(5) | PR, Push |
+| **iflytek** | 5 | 50.0% | iflytek/astron-harness-tutorial(2), iflytek/astron-rpa(2), iflytek/skillhub(1) | Issue, PR, Push |
 
 ### 4.2 仓库详细 Top 10
 
 | 排名 | 仓库 | 活动数 | PR数 | Issue数 | Commit数 | 关键工作 |
 |------|------|--------|------|---------|---------|----------|
 | 1 | **bbdu3/bbdu3** | 5 | 1 | 0 | 4 | PR #1: pr; Commit: Merge pull request #1 from bbdu3/issue-1; Commit: pr |
-| 2 | **iflytek/astron-rpa** | 2 | 1 | 1 | 0 | PR #845: Fix off-by-one error in task retry handli; Issue #844: [Bug]: `engine/..../executor.py`中任务重试次 |
-| 3 | **iflytek/astron-harness-tutorial** | 1 | 1 | 0 | 0 | PR #73: docs: Fix AstronClaw links and improve Loo |
+| 2 | **iflytek/astron-harness-tutorial** | 2 | 1 | 0 | 1 | PR #73: docs: Fix AstronClaw links and improve Loo; Commit: repair-md |
+| 3 | **iflytek/astron-rpa** | 2 | 1 | 1 | 0 | PR #845: Fix off-by-one error in task retry handli; Issue #844: [Bug]: `engine/..../executor.py`中任务重试次 |
 | 4 | **iflytek/skillhub** | 1 | 0 | 1 | 0 | Issue #740: [Bug] API message localization depends |
 
 ---
@@ -106,14 +107,13 @@ iflytek                        ████████             44%
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | iflytek/astron-rpa | [#845](https://github.com/iflytek/astron-rpa/pull/845) | Fix off-by-one error in task retry handling | ✅ 已合并 |
-| 2 | bbdu3/bbdu3 | [#1](https://github.com/bbdu3/bbdu3/pull/1) | pr | ✅ 已合并 |
+| 1 | iflytek/astron-harness-tutorial | [#73](https://github.com/iflytek/astron-harness-tutorial/pull/73) | docs: Fix AstronClaw links and improve Loomy quick-start documentation | ✅ 已合并 |
+| 2 | iflytek/astron-rpa | [#845](https://github.com/iflytek/astron-rpa/pull/845) | Fix off-by-one error in task retry handling | ✅ 已合并 |
+| 3 | bbdu3/bbdu3 | [#1](https://github.com/bbdu3/bbdu3/pull/1) | pr | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
-| # | 仓库 | PR | 标题 | 状态 |
-|---|------|----|------|------|
-| 1 | iflytek/astron-harness-tutorial | [#73](https://github.com/iflytek/astron-harness-tutorial/pull/73) | docs: Fix AstronClaw links and improve Loomy quick-start documentation | 🔄 开放 |
+> 本周期无开放的 PR。
 
 ---
 
@@ -139,6 +139,14 @@ iflytek                        ████████             44%
   - Commit: Update readme.md
   - Commit: Update readme.md
 
+### iflytek/astron-harness-tutorial（2 次活动）
+
+- **PR**: 1 个
+- **Commit**: 1 次
+- **主要工作**:
+  - PR #73: docs: Fix AstronClaw links and improve Loomy quick-start doc
+  - Commit: repair-md
+
 ### iflytek/astron-rpa（2 次活动）
 
 - **PR**: 1 个
@@ -146,12 +154,6 @@ iflytek                        ████████             44%
 - **主要工作**:
   - PR #845: Fix off-by-one error in task retry handling
   - Issue #844: [Bug]: `engine/..../executor.py`中任务重试次数判断错误
-
-### iflytek/astron-harness-tutorial（1 次活动）
-
-- **PR**: 1 个
-- **主要工作**:
-  - PR #73: docs: Fix AstronClaw links and improve Loomy quick-start doc
 
 ### iflytek/skillhub（1 次活动）
 
@@ -167,6 +169,7 @@ iflytek                        ████████             44%
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | bbdu3/bbdu3 | 4 | 2026-08-17 | Merge pull request #1 from bbdu3/issue-1; pr; Update readme.md |
+| iflytek/astron-harness-tutorial | 1 | 2026-08-20 | repair-md |
 
 ---
 
@@ -182,4 +185,4 @@ iflytek                        ████████             44%
 
 ---
 
-*报告生成时间：2026-11-21（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*
