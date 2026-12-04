@@ -69,7 +69,7 @@ iflytek                        ██████████           50%
 |------|--------|--------|----------|
 | 2026-08-15（六） | 0 | ░░░░░ | — |
 | 2026-08-16（日） | 0 | ░░░░░ | — |
-| **2026-08-17（一）** | **7** | ███████ | 7 项活动（bbdu3/bbdu3), iflytek/astron-rpa), bbdu3/bbdu3） |
+| **2026-08-17（一）** | **7** | ███████ | 7 项活动（bbdu3/bbdu3), bbdu3/bbdu3, iflytek/astron-rpa)） |
 | 2026-08-18（二） | 0 | ░░░░░ | — |
 | 2026-08-19（三） | 0 | ░░░░░ | — |
 | 2026-08-20（四） | 2 | ██░░░ | PR #73 (iflytek/astron-harness-tutorial); iflytek/astron-harness-tutorial: repair-md
@@ -185,4 +185,4 @@ Signed |
 
 ---
 
-*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*

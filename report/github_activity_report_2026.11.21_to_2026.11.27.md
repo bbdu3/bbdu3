@@ -15,10 +15,10 @@
 |------|------|
 | 涉及组织数 | **1** 个 |
 | 涉及仓库数 | **2** 个 |
-| Pull Request 数 | **3** 个（已合并 1，开放 2） |
+| Pull Request 数 | **3** 个（已合并 2，开放 1） |
 | Issue 数 | **0** 个 |
 | Commit 数 | **0** 次 |
-| 活动事件数 | **12** 次 |
+| 活动事件数 | **14** 次 |
 | 总活动量 | **3** |
 
 ### 🎯 工作重心分布
@@ -30,8 +30,8 @@ modelcontextprotocol           ████████████████�
 ### 💡 核心总结
 
 1. **modelcontextprotocol** 是最大贡献方向（100%），涉及 2 个仓库，共 3 次活动。
-2. 共 **1** 个 PR 已合并，覆盖 1 个仓库。
-3. **2** 个 PR 仍在开放/Review 中。
+2. 共 **2** 个 PR 已合并，覆盖 1 个仓库。
+3. **1** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-11-23**（2 次活动），展现了高强度的工作节奏。
 
 ### 📊 与上一周对比
@@ -55,12 +55,14 @@ modelcontextprotocol           ████████████████�
 | 指标 | 数量 | 说明 |
 |------|------|------|
 | 📊 **总活动** | **3** | PR + Issue + Commit |
-| 📝 **Pull Request** | 3 | 已合并 1，开放 2 |
+| 📝 **Pull Request** | 3 | 已合并 2，开放 1 |
 | 📋 **Issue** | 0 | 创建 Issue |
 | 💻 **Commit** | 0 | 代码提交 |
 | 🔀 **PullRequestEvent** | 6 | PR 操作 |
 | 👀 **PullRequestReviewEvent** | 3 | PR Review |
 | 💬 **IssueCommentEvent** | 2 | Issue 评论 |
+| 🌿 **CreateEvent** | 1 | 创建分支/标签 |
+| 🗑️ **DeleteEvent** | 1 | 删除分支 |
 | 📝 **PushEvent** | 1 | 代码推送 |
 
 ---
@@ -104,14 +106,14 @@ modelcontextprotocol           ████████████████�
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | modelcontextprotocol/swift-sdk | [#332](https://github.com/modelcontextprotocol/swift-sdk/pull/332) | fix: distinguish invalid JSON-RPC messages from JSON parse errors in H | 🔒 已关闭 |
+| 1 | modelcontextprotocol/swift-sdk | [#375](https://github.com/modelcontextprotocol/swift-sdk/pull/375) | fix: Distinguish invalid JSON-RPC messages from JSON parse errors | 🔒 已关闭 |
+| 2 | modelcontextprotocol/swift-sdk | [#332](https://github.com/modelcontextprotocol/swift-sdk/pull/332) | fix: distinguish invalid JSON-RPC messages from JSON parse errors in H | 🔒 已关闭 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | modelcontextprotocol/swift-sdk | [#375](https://github.com/modelcontextprotocol/swift-sdk/pull/375) | fix: Distinguish invalid JSON-RPC messages from JSON parse errors | 🔄 开放 |
-| 2 | modelcontextprotocol/php-sdk | [#772](https://github.com/modelcontextprotocol/php-sdk/pull/772) | [server] Fix exclusive numeric bounds in generated tool schemas | 🔄 开放 |
+| 1 | modelcontextprotocol/php-sdk | [#772](https://github.com/modelcontextprotocol/php-sdk/pull/772) | [server] Fix exclusive numeric bounds in generated tool schemas | 🔄 开放 |
 
 ---
 
@@ -157,4 +159,4 @@ modelcontextprotocol           ████████████████�
 
 ---
 
-*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*

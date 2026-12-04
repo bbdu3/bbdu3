@@ -66,7 +66,7 @@ airockchip                     █                    9%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2026-10-10（六） | 4 | ████░ | 4 项活动（iflytek/iFly-Skills), iflytek/astron-rpa） |
+| 2026-10-10（六） | 4 | ████░ | 4 项活动（iflytek/astron-rpa, iflytek/iFly-Skills)） |
 | 2026-10-11（日） | 0 | ░░░░░ | — |
 | 2026-10-12（一） | 1 | █░░░░ | iflytek/astron-rpa: supplement CI process
 
@@ -175,4 +175,4 @@ Signed- |
 
 ---
 
-*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*

@@ -18,7 +18,7 @@
 | Pull Request 数 | **4** 个（已合并 2，开放 2） |
 | Issue 数 | **2** 个 |
 | Commit 数 | **2** 次 |
-| 活动事件数 | **21** 次 |
+| 活动事件数 | **15** 次 |
 | 总活动量 | **8** |
 
 ### 🎯 工作重心分布
@@ -64,13 +64,13 @@ bbdu3                          ██                   12%
 | 📝 **Pull Request** | 4 | 已合并 2，开放 2 |
 | 📋 **Issue** | 2 | 创建 Issue |
 | 💻 **Commit** | 2 | 代码提交 |
-| 💬 **IssueCommentEvent** | 6 | Issue 评论 |
-| 🔀 **PullRequestEvent** | 5 | PR 操作 |
+| 💬 **IssueCommentEvent** | 4 | Issue 评论 |
+| 🔀 **PullRequestEvent** | 3 | PR 操作 |
 | 📋 **IssuesEvent** | 3 | Issue 操作 |
-| 🍴 **ForkEvent** | 3 | Fork |
 | 🌿 **CreateEvent** | 2 | 创建分支/标签 |
 | 🗑️ **DeleteEvent** | 1 | 删除分支 |
 | 📝 **PushEvent** | 1 | 代码推送 |
+| 🍴 **ForkEvent** | 1 | Fork |
 
 ---
 
@@ -84,7 +84,7 @@ bbdu3                          ██                   12%
 | 2026-11-03（二） | 0 | ░░░░░ | — |
 | 2026-11-04（三） | 2 | ██░░░ | PR #4150 (ggml-org/whisper.cpp); PR #660 (modelcontextprotocol/php-sdk) |
 | 2026-11-05（四） | 1 | █░░░░ | PR #670 (modelcontextprotocol/php-sdk) |
-| **2026-11-06（五）** | **5** | █████ | 5 项活动（bbdu3/bbdu3, modelcontextprotocol/swift-sdk), iflytek/astron-rpa） |
+| **2026-11-06（五）** | **5** | █████ | 5 项活动（iflytek/astron-rpa, bbdu3/bbdu3, modelcontextprotocol/swift-sdk)） |
 
 > **活跃高峰**：2026-11-06（5 次活动）为最高峰。
 
@@ -200,4 +200,4 @@ bbdu3                          ██                   12%
 
 ---
 
-*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*

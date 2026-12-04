@@ -79,7 +79,7 @@ ggml-org                       ██                   10%
 | 2026-11-07（六） | 0 | ░░░░░ | — |
 | 2026-11-08（日） | 2 | ██░░░ | modelcontextprotocol/php-sdk: [Server] Allow conte; modelcontextprotocol/php-sdk-server: [Server] Allo |
 | 2026-11-09（一） | 1 | █░░░░ | PR #328 (modelcontextprotocol/swift-sdk) |
-| 2026-11-10（二） | 4 | ████░ | 4 项活动（modelcontextprotocol/php-sdk, modelcontextprotocol/typescript-sdk), modelcontextprotocol/php-sdk-client） |
+| 2026-11-10（二） | 4 | ████░ | 4 项活动（modelcontextprotocol/typescript-sdk), ggml-org/whisper.cpp), modelcontextprotocol/php-sdk） |
 | 2026-11-11（三） | 0 | ░░░░░ | — |
 | 2026-11-12（四） | 0 | ░░░░░ | — |
 | 2026-11-13（五） | 3 | ███░░ | PR #3853 (modelcontextprotocol/python-sdk); PR #3181 (modelcontextprotocol/typescript-sdk); Issue #3854 |
@@ -199,4 +199,4 @@ ggml-org                       ██                   10%
 
 ---
 
-*报告生成时间：2026-11-28（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*
