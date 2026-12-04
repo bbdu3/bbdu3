@@ -4,13 +4,52 @@ on:
   schedule:
     - cron: '0 1 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
+  check-configuration:
+    name: Check WakaTime configuration
+    runs-on: ubuntu-latest
+    outputs:
+      configured: ${{ steps.check.outputs.configured }}
+    steps:
+      - name: Check required secrets
+        id: check
+        env:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+        run: |
+          missing=()
+          [[ -n "$WAKATIME_API_KEY" ]] || missing+=(WAKATIME_API_KEY)
+          [[ -n "$GH_TOKEN" ]] || missing+=(GH_TOKEN)
+
+          if (( ${#missing[@]} > 0 )); then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::WakaTime update skipped. Configure repository secrets: ${missing[*]}"
+            {
+              echo '### WakaTime update skipped'
+              echo
+              echo "Missing repository secrets: ${missing[*]}."
+              echo 'Add them under Settings > Secrets and variables > Actions, then run this workflow again.'
+              echo 'See [setup instructions](https://github.com/bbdu3/bbdu3/blob/main/.github/WAKATIME.md).'
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update-readme:
     name: Update Readme with Metrics
+    needs: check-configuration
+    if: needs.check-configuration.outputs.configured == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Profile Readme Development Stats
         uses: anmol098/waka-readme-stats@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}P
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          PUSH_TOKEN: ${{ github.token }}
