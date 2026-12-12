@@ -18,7 +18,7 @@
 | Pull Request 数 | **5** 个（已合并 3，开放 2） |
 | Issue 数 | **1** 个 |
 | Commit 数 | **4** 次 |
-| 活动事件数 | **31** 次 |
+| 活动事件数 | **11** 次 |
 | 总活动量 | **10** |
 
 ### 🎯 工作重心分布
@@ -62,13 +62,12 @@ ggml-org                       ██                   10%
 | 📝 **Pull Request** | 5 | 已合并 3，开放 2 |
 | 📋 **Issue** | 1 | 创建 Issue |
 | 💻 **Commit** | 4 | 代码提交 |
-| 💬 **IssueCommentEvent** | 9 | Issue 评论 |
-| 🔀 **PullRequestEvent** | 8 | PR 操作 |
-| 🌿 **CreateEvent** | 5 | 创建分支/标签 |
-| 📝 **PushEvent** | 4 | 代码推送 |
-| 🍴 **ForkEvent** | 2 | Fork |
-| 🗑️ **DeleteEvent** | 2 | 删除分支 |
+| 💬 **IssueCommentEvent** | 3 | Issue 评论 |
+| 🔀 **PullRequestEvent** | 3 | PR 操作 |
+| 🌿 **CreateEvent** | 2 | 创建分支/标签 |
 | 📋 **IssuesEvent** | 1 | Issue 操作 |
+| 🍴 **ForkEvent** | 1 | Fork |
+| 🗑️ **DeleteEvent** | 1 | 删除分支 |
 
 ---
 
@@ -79,7 +78,7 @@ ggml-org                       ██                   10%
 | 2026-11-07（六） | 0 | ░░░░░ | — |
 | 2026-11-08（日） | 2 | ██░░░ | modelcontextprotocol/php-sdk: [Server] Allow conte; modelcontextprotocol/php-sdk-server: [Server] Allo |
 | 2026-11-09（一） | 1 | █░░░░ | PR #328 (modelcontextprotocol/swift-sdk) |
-| 2026-11-10（二） | 4 | ████░ | 4 项活动（modelcontextprotocol/typescript-sdk), ggml-org/whisper.cpp), modelcontextprotocol/php-sdk） |
+| 2026-11-10（二） | 4 | ████░ | 4 项活动（modelcontextprotocol/php-sdk-client, ggml-org/whisper.cpp), modelcontextprotocol/php-sdk） |
 | 2026-11-11（三） | 0 | ░░░░░ | — |
 | 2026-11-12（四） | 0 | ░░░░░ | — |
 | 2026-11-13（五） | 3 | ███░░ | PR #3853 (modelcontextprotocol/python-sdk); PR #3181 (modelcontextprotocol/typescript-sdk); Issue #3854 |
@@ -134,7 +133,7 @@ ggml-org                       ██                   10%
 
 | # | 仓库 | Issue | 标题 | 状态 |
 |---|------|-------|------|------|
-| 1 | modelcontextprotocol/python-sdk | [#3854](https://github.com/modelcontextprotocol/python-sdk/issues/3854) | five unused variables left in server code and examples | 🟢 开放 |
+| 1 | modelcontextprotocol/python-sdk | [#3854](https://github.com/modelcontextprotocol/python-sdk/issues/3854) | five unused variables left in server code and examples | ✅ 已关闭 |
 
 ---
 
@@ -199,4 +198,4 @@ ggml-org                       ██                   10%
 
 ---
 
-*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-12（北京时间） | 数据来源：GitHub Search API, Events API*

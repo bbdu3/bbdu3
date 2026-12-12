@@ -15,10 +15,9 @@
 |------|------|
 | 涉及组织数 | **4** 个 |
 | 涉及仓库数 | **5** 个 |
-| Pull Request 数 | **4** 个（已合并 2，开放 2） |
+| Pull Request 数 | **4** 个（已合并 3，开放 1） |
 | Issue 数 | **2** 个 |
 | Commit 数 | **2** 次 |
-| 活动事件数 | **15** 次 |
 | 总活动量 | **8** |
 
 ### 🎯 工作重心分布
@@ -33,8 +32,8 @@ bbdu3                          ██                   12%
 ### 💡 核心总结
 
 1. **modelcontextprotocol** 是最大贡献方向（62%），涉及 2 个仓库，共 5 次活动。
-2. 共 **2** 个 PR 已合并，覆盖 1 个仓库。
-3. **2** 个 PR 仍在开放/Review 中。
+2. 共 **3** 个 PR 已合并，覆盖 2 个仓库。
+3. **1** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-11-06**（5 次活动），展现了高强度的工作节奏。
 5. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
 6. 在 2 个仓库提交了 **2** 次代码。
@@ -61,16 +60,9 @@ bbdu3                          ██                   12%
 | 指标 | 数量 | 说明 |
 |------|------|------|
 | 📊 **总活动** | **8** | PR + Issue + Commit |
-| 📝 **Pull Request** | 4 | 已合并 2，开放 2 |
+| 📝 **Pull Request** | 4 | 已合并 3，开放 1 |
 | 📋 **Issue** | 2 | 创建 Issue |
 | 💻 **Commit** | 2 | 代码提交 |
-| 💬 **IssueCommentEvent** | 4 | Issue 评论 |
-| 🔀 **PullRequestEvent** | 3 | PR 操作 |
-| 📋 **IssuesEvent** | 3 | Issue 操作 |
-| 🌿 **CreateEvent** | 2 | 创建分支/标签 |
-| 🗑️ **DeleteEvent** | 1 | 删除分支 |
-| 📝 **PushEvent** | 1 | 代码推送 |
-| 🍴 **ForkEvent** | 1 | Fork |
 
 ---
 
@@ -84,7 +76,7 @@ bbdu3                          ██                   12%
 | 2026-11-03（二） | 0 | ░░░░░ | — |
 | 2026-11-04（三） | 2 | ██░░░ | PR #4150 (ggml-org/whisper.cpp); PR #660 (modelcontextprotocol/php-sdk) |
 | 2026-11-05（四） | 1 | █░░░░ | PR #670 (modelcontextprotocol/php-sdk) |
-| **2026-11-06（五）** | **5** | █████ | 5 项活动（iflytek/astron-rpa, bbdu3/bbdu3, modelcontextprotocol/swift-sdk)） |
+| **2026-11-06（五）** | **5** | █████ | 5 项活动（bbdu3/bbdu3, modelcontextprotocol/swift-sdk), iflytek/astron-rpa） |
 
 > **活跃高峰**：2026-11-06（5 次活动）为最高峰。
 
@@ -119,15 +111,15 @@ bbdu3                          ██                   12%
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | modelcontextprotocol/php-sdk | [#670](https://github.com/modelcontextprotocol/php-sdk/pull/670) | [Server] Allow context propagation into handler fibers | ✅ 已合并 |
-| 2 | modelcontextprotocol/php-sdk | [#660](https://github.com/modelcontextprotocol/php-sdk/pull/660) | [Client] Support completing OAuth authorization in a later request | ✅ 已合并 |
+| 1 | modelcontextprotocol/swift-sdk | [#323](https://github.com/modelcontextprotocol/swift-sdk/pull/323) | Fix: JSON-RPC message loss when TCP reads contain heartbeats | 🔒 已关闭 |
+| 2 | modelcontextprotocol/php-sdk | [#670](https://github.com/modelcontextprotocol/php-sdk/pull/670) | [Server] Allow context propagation into handler fibers | ✅ 已合并 |
+| 3 | modelcontextprotocol/php-sdk | [#660](https://github.com/modelcontextprotocol/php-sdk/pull/660) | [Client] Support completing OAuth authorization in a later request | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | modelcontextprotocol/swift-sdk | [#323](https://github.com/modelcontextprotocol/swift-sdk/pull/323) | Fix: JSON-RPC message loss when TCP reads contain heartbeats | 🔄 开放 |
-| 2 | ggml-org/whisper.cpp | [#4150](https://github.com/ggml-org/whisper.cpp/pull/4150) | whisper: validate model headers and vocabulary bounds before loading | 🔄 开放 |
+| 1 | ggml-org/whisper.cpp | [#4150](https://github.com/ggml-org/whisper.cpp/pull/4150) | whisper: validate model headers and vocabulary bounds before loading | 🔄 开放 |
 
 ---
 
@@ -135,8 +127,8 @@ bbdu3                          ██                   12%
 
 | # | 仓库 | Issue | 标题 | 状态 |
 |---|------|-------|------|------|
-| 1 | modelcontextprotocol/swift-sdk | [#324](https://github.com/modelcontextprotocol/swift-sdk/issues/324) | Client.withBatch leaves per-request tasks pending when transport.send  | 🟢 开放 |
-| 2 | modelcontextprotocol/swift-sdk | [#322](https://github.com/modelcontextprotocol/swift-sdk/issues/322) | NetworkTransport drops a JSON message when a TCP receive contains a he | 🟢 开放 |
+| 1 | modelcontextprotocol/swift-sdk | [#324](https://github.com/modelcontextprotocol/swift-sdk/issues/324) | Client.withBatch leaves per-request tasks pending when transport.send  | ✅ 已关闭 |
+| 2 | modelcontextprotocol/swift-sdk | [#322](https://github.com/modelcontextprotocol/swift-sdk/issues/322) | NetworkTransport drops a JSON message when a TCP receive contains a he | ✅ 已关闭 |
 
 ---
 
@@ -200,4 +192,4 @@ bbdu3                          ██                   12%
 
 ---
 
-*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-12（北京时间） | 数据来源：GitHub Search API, Events API*

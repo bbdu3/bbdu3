@@ -18,7 +18,7 @@
 | Pull Request 数 | **0** 个（已合并 0，开放 0） |
 | Issue 数 | **0** 个 |
 | Commit 数 | **1** 次 |
-| 活动事件数 | **2** 次 |
+| 活动事件数 | **3** 次 |
 | 总活动量 | **1** |
 
 ### 🎯 工作重心分布
@@ -39,10 +39,10 @@ bbdu3                          ████████████████�
 
 | 指标 | 上周 | 本周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 3 | **1** | -67% | 📉 -2 |
+| **总活动量** | 5 | **1** | -80% | 📉 -4 |
 | Pull Request | 3 | 0 | -100% | 📉 -3 |
 | Issue | 0 | 0 | N/A | ➡️ 持平 |
-| Commit | 0 | 1 | 🆕 新增 | 📈 +1 |
+| Commit | 2 | 1 | -50% | 📉 -1 |
 
 - 🆕 **新增活跃仓库**：`bbdu3/bbdu3`
 - ❌ **不再活跃的仓库**：`modelcontextprotocol/php-sdk`, `modelcontextprotocol/swift-sdk`
@@ -58,6 +58,7 @@ bbdu3                          ████████████████�
 | 📝 **Pull Request** | 0 | 已合并 0，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
 | 💻 **Commit** | 1 | 代码提交 |
+| 📝 **PushEvent** | 1 | 代码推送 |
 | 🔀 **PullRequestEvent** | 1 | PR 操作 |
 | 💬 **IssueCommentEvent** | 1 | Issue 评论 |
 
@@ -144,4 +145,4 @@ bbdu3                          ████████████████�
 
 ---
 
-*报告生成时间：2026-12-05（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-12（北京时间） | 数据来源：GitHub Search API, Events API*
