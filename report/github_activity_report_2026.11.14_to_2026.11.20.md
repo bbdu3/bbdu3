@@ -18,7 +18,6 @@
 | Pull Request 数 | **1** 个（已合并 0，开放 1） |
 | Issue 数 | **0** 个 |
 | Commit 数 | **0** 次 |
-| 活动事件数 | **1** 次 |
 | 总活动量 | **1** |
 
 ### 🎯 工作重心分布
@@ -57,7 +56,6 @@ modelcontextprotocol           ████████████████�
 | 📝 **Pull Request** | 1 | 已合并 0，开放 1 |
 | 📋 **Issue** | 0 | 创建 Issue |
 | 💻 **Commit** | 0 | 代码提交 |
-| 💬 **IssueCommentEvent** | 1 | Issue 评论 |
 
 ---
 
@@ -142,4 +140,4 @@ modelcontextprotocol           ████████████████�
 
 ---
 
-*报告生成时间：2026-12-19（北京时间） | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-26（北京时间） | 数据来源：GitHub Search API, Events API*
